@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+  h1, h2, h3, h4 {
+    @apply font-display font-semibold tracking-tight text-ink-900 dark:text-white;
+  }
+  :focus-visible {
+    @apply outline-none ring-2 ring-primary-500 ring-offset-2 ring-offset-white dark:ring-offset-ink-950 rounded-sm;
+  }
+  ::selection {
+    @apply bg-primary-500/20;
+  }
+}
+
+@layer components {
+  .container-nexora {
+    @apply mx-auto w-full max-w-[1280px] px-5 sm:px-8 lg:px-10;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 font-mono text-2xs uppercase tracking-[0.16em] text-primary-600 dark:text-accent-400;
+  }
+
+  .btn-base {
+    @apply inline-flex items-center justify-center gap-2 rounded-full font-body font-semibold transition-all duration-200 disabled:opacity-50 disabled:pointer-events-none whitespace-nowrap;
+  }
+  .btn-primary {
+    @apply btn-base bg-primary-500 text-white shadow-soft hover:bg-primary-600 hover:shadow-lift active:scale-[0.98];
+  }
+  .btn-secondary {
+    @apply btn-base bg-white text-ink-800 border border-ink-200 hover:border-primary-300 hover:text-primary-600 dark:bg-ink-800 dark:text-ink-100 dark:border-ink-600 dark:hover:border-primary-400;
+  }
+  .btn-ghost {
+    @apply btn-base bg-transparent text-ink-700 hover:bg-ink-100 dark:text-ink-200 dark:hover:bg-ink-800;
+  }
+
+  .input-field {
+    @apply w-full rounded-xl border border-ink-200 dark:border-ink-700 bg-white dark:bg-ink-900 px-4 py-2.5 text-sm outline-none focus:border-primary-400;
+  }
+
+  .card-surface {
+    @apply rounded-2xl border border-ink-100 bg-white dark:border-ink-700/70 dark:bg-ink-900 shadow-soft;
+  }
+
+  .section-pad {
+    @apply py-20 sm:py-24 lg:py-30;
+  }
+
+  .flow-line {
+    stroke-dasharray: 6 6;
+  }
+
+  .glass-panel {
+    @apply backdrop-blur-xl bg-white/70 dark:bg-ink-900/60 border border-white/60 dark:border-ink-700/60;
+  }
+
+  .bg-dot-grid {
+    background-image: radial-gradient(circle at 1px 1px, rgba(100, 116, 139, 0.18) 1px, transparent 0);
+    background-size: 28px 28px;
+  }
+}

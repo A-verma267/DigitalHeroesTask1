@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#2E5AFF" />
+    <title>Nexora Business Solutions — Websites, AI Automation & Marketing for Growing Businesses</title>
+    <meta
+      name="description"
+      content="Nexora Business Solutions helps businesses grow through professional website development, AI automation & AI agents, and full-funnel digital marketing."
+    />
+    <link rel="canonical" href="https://www.nexorabusiness.com/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Nexora Business Solutions" />
+    <meta property="og:title" content="Nexora Business Solutions — Websites, AI Automation & Marketing" />
+    <meta
+      property="og:description"
+      content="Helping businesses grow through websites, AI automation, and digital marketing."
+    />
+    <meta property="og:url" content="https://www.nexorabusiness.com/" />
+    <meta property="og:image" content="/og-image.png" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Nexora Business Solutions" />
+    <meta name="twitter:description" content="Websites, AI Automation & Marketing for growing businesses." />
+    <meta name="twitter:image" content="/og-image.png" />
+
+    <meta name="robots" content="index, follow" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Fonts: preloaded + swapped for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      // Prevent theme flash: applied before React mounts
+      (function () {
+        var stored = localStorage.getItem('nexora-theme');
+        var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        if (theme === 'dark') document.documentElement.classList.add('dark');
+      })();
+    </script>
+  </head>
+  <body class="bg-white dark:bg-ink-950 text-ink-800 dark:text-ink-100 font-body antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
